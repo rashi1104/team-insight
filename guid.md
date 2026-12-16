@@ -517,7 +517,7 @@ Team InsightはBacklog OAuth 2.0で認証を行うため、事前にBacklogで�
 
 ```bash
 # GitHubからクローン
-git clone https://github.com/rasshii/team-insight.git
+git clone https://github.com/rashi1104/team-insight.git
 cd team-insight
 
 # ディレクトリ構造を確認
